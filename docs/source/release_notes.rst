@@ -5,6 +5,8 @@ Development - |version|
 -----------------------
 .. *Release Date: MMM. DD, YYYY*
 
+* Add an ``AGENTS.md`` guide to help AI coding agents follow BSK-RL's conventions
+  for code, tests, examples, and documentation. See issue #376.
 * Add opt-in buffer-conditioned termination to :class:`~bsk_rl.act.Downlink` with
   ``variable_duration_downlink=True``. Downlink actions stop once storage is empty,
   subject to a configurable 10-second minimum when the buffer is empty at action
